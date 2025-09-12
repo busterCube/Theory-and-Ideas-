@@ -98,7 +98,7 @@ The proposed CNT sheet-based fusion architecture offers a compelling alternative
 
 ## Abstract
 
-This document outlines a next-generation fusion substrate architecture utilizing Deuterium-Tritium (D-T) pairs embedded within a Carbon Nanotube (CNT) scaffold, stabilized by Boron attractor atoms and compressed by Tantalum high-Z pushers. The system is energized through rotational inertia induced by laser arrays and electromagnetic field pressure. This configuration offers a promising pathway toward sustained, high-yield fusion with minimized radiation and material degradation, surpassing current fusion reactor benchmarks in both efficiency and cleanliness.
+This document outlines a next-generation fusion substrate architecture utilizing Deuterium-Tritium (D-T) pairs embedded within a Carbon Nanotube (CNT) scaffold, (stabilized by Boron attractor atoms)* and compressed by Tantalum high-Z pushers. The system is energized through rotational inertia induced by laser arrays and electromagnetic field pressure. This configuration offers a promising pathway toward sustained, high-yield fusion with minimized radiation and material degradation, surpassing current fusion reactor benchmarks in both efficiency and cleanliness.
 
 ## 1. Structural Overview
 
@@ -107,7 +107,7 @@ This document outlines a next-generation fusion substrate architecture utilizing
 The fusion lattice is composed of:
 
 - D-T pairs aligned linearly within CNT channels
-- Boron atoms embedded in the CNT walls, electrostatically attracting and stabilizing the D-T nuclei
+- (Incorrect/False) Boron atoms embedded in the CNT walls, electrostatically attracting and stabilizing the D-T nuclei*
 - Tantalum atoms positioned externally to exert inertial compression via directed momentum
 - CNT scaffold providing structural integrity and rotational inertia
 
@@ -115,7 +115,7 @@ The fusion lattice is composed of:
 
 - Laser arrays induce rotational spin in the CNT structure, generating centripetal force
 - Electromagnetic fields apply radial pressure, enhancing confinement and compression
-- The combined forces create a push-pull dynamic: Tantalum atoms push D-T nuclei inward while Boron atoms pull them together, increasing fusion probability
+- The combined forces create a push-pull dynamic: Tantalum atoms push D-T nuclei inward (while Boron atoms pull them together)*, increasing fusion probability
 
 ## 2. Atomic Interactions and Fusion Dynamics
 
@@ -229,6 +229,9 @@ This system doesn’t change the physics of D-T fusion—it amplifies its effici
 
 The Push-Pull CNT Fusion Lattice represents a paradigm shift in fusion design. By combining atomic-scale compression with rotational and electromagnetic confinement, and leveraging boron’s neutron moderation and tantalum’s inertial resilience, this system offers a clean, high-yield, and scalable fusion substrate. It addresses the core limitations of current fusion reactors—radiation, pulsed operation, and material degradation—while opening new avenues for sustained energy generation and tritium self-sufficiency
 
+
+# *NOTE: Bonor-10 has no electorstatic attraction to D or T.
+
 # Capital Cost Analysis of a 296 MW Push-Pull D–T Fusion Reactor
 
 ## Abstract
@@ -312,3 +315,4 @@ Fusion’s higher upfront cost is offset by long-term safety, scalability, and r
 ## 7. Conclusion
 
 The capital cost of constructing a 296 MW push-pull D–T fusion reactor is substantial but justified by its safety, efficiency, and long-term sustainability. As material science, control systems, and fuel cycles mature, this architecture offers a viable path toward decentralized, clean energy infrastructure. Future work should focus on cost modeling for tritium breeding, CNT lattice durability, and urban deployment scenarios.
+
